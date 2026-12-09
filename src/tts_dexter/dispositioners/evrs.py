@@ -99,21 +99,21 @@ class DfBulkEvrDispositioner(Dispositioner):
                 condition = ruledef['Condition']
                 if condition == 'nameMatch':
                     if row['name'] == ruledef['Name']:
-                        row.new_dispo().custom(ruledef['Headline'], ruledef['Disposition Message'])
+                        row.dexter.new_dispo().custom(ruledef['Headline'], ruledef['Disposition Message'])
                 elif condition == 'nameRegex':
                     if re.fullmatch(ruledef['Name'], row['name']):
-                        row.new_dispo().custom(ruledef['Headline'], ruledef['Disposition Message'])
+                        row.dexter.new_dispo().custom(ruledef['Headline'], ruledef['Disposition Message'])
                 elif condition == 'messageRegex':
                     if row['name'] == ruledef['Name'] and re.fullmatch(ruledef['Message Regex'], row['message']):
-                        row.new_dispo().custom(ruledef['Headline'], ruledef['Disposition Message'])
+                        row.dexter.new_dispo().custom(ruledef['Headline'], ruledef['Disposition Message'])
                 elif condition == 'bothRegex':
                     if re.match(ruledef['Name'], row['name']) and re.match(ruledef['Message Regex'], row['message']):
-                        row.new_dispo().custom(ruledef['Headline'], ruledef['Disposition Message'])
+                        row.dexter.new_dispo().custom(ruledef['Headline'], ruledef['Disposition Message'])
                 else:
                     raise Exception(f"Condition \"{condition}\" is not understood.")
 
-            if len(row.dispositions) == 0:
-                row.add_dispo(
+            if len(row.dexter.dispositions) == 0:
+                row.dexter.add_dispo(
                     Disposition.from_definition(
                         'No Autodisposition', 'Manual Disposition Needed', DISPO_SEVERITY.UNKNOWN
                     )

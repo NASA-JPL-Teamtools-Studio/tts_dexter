@@ -200,7 +200,7 @@ def test_dex_with_tts_dataframe_rows():
         @dispo_method([input_name])
         def mark_all_ok(self, df):
             for _, row in df.iterrows():
-                row.new_dispo().expected("OK")
+                row.dexter.new_dispo().expected("OK")
 
     dex.init_dispositioner(_FrameDispositioner)
     dex.disposition_all()

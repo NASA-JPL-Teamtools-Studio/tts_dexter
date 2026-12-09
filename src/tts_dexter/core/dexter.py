@@ -1,5 +1,7 @@
 import pdb
 
+import pandas as pd
+
 from tts_utilities.logger import create_logger
 
 from tts_data_utils.invulnerable_data_manager.invulnerable_data_manager import InvulnerableDataManager
@@ -122,7 +124,10 @@ class Dexter(InvulnerableDataManager):
                 # TtsDataFrame and other pandas-like types should implement copy()
                 stamped = container.copy()
 
-            stamped.stamp_all(self.dispo_choice, self.dispo_format)
+            if isinstance(stamped, pd.DataFrame):
+                stamped.dexter.stamp_all(self.dispo_choice, self.dispo_format)
+            else:
+                stamped.stamp_all(self.dispo_choice, self.dispo_format)
             self.all_output_data.set_data_one(name, stamped)
             outputs[name] = stamped
 
