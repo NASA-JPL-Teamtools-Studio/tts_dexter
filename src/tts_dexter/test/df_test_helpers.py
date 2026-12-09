@@ -40,7 +40,7 @@ def make_lad_frame(rules_csv, actuals_csv, group_filter=None):
         to :class:`~tts_dexter.dispositioners.eha.DfLadEhaDispositioner`.
     """
     rules = pd.read_csv(rules_csv, dtype=str, keep_default_na=False)
-    actuals = pd.read_csv(actuals_csv)
+    actuals = pd.read_csv(actuals_csv, float_precision='round_trip')
 
     if group_filter is not None:
         rules = rules[rules['Group'] == group_filter].copy()
