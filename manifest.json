@@ -1,7 +1,7 @@
 {
-  "muszynsk-dexter-ci-docs": {
+  "main": {
     "published": "2026-12-09",
-    "ref": "muszynsk/dexter-ci-docs",
+    "ref": "main",
     "type": "branch"
   }
 }
