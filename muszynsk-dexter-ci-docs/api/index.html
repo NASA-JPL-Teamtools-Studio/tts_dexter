@@ -1,0 +1,2194 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>API reference - tts_dexter</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../assets/_mkdocstrings.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "API reference";
+        var mkdocs_page_input_path = "api.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+<meta name="tts-page-url" content="api/"></head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> tts_dexter
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">API reference</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#core">Core</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#dexter">Dexter</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.dexter">dexter</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.dexter.Dexter">Dexter</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dexter.Dexter.disposition_all">disposition_all</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dexter.Dexter.init_dispositioner">init_dispositioner</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dexter.Dexter.stamp_all">stamp_all</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dexter.Dexter.stamp_all_to_outputs">stamp_all_to_outputs</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#dispositions">Dispositions</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.dispo">dispo</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.dispo.DISPO_FORMAT">DISPO_FORMAT</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.dispo.DISPO_SEVERITY">DISPO_SEVERITY</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.DISPO_SEVERITY.__init__">__init__</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition">Disposition</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.color">color</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.populated">populated</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.benign">benign</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.critical">critical</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.custom">custom</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.expected">expected</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.format">format</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.format_excel">format_excel</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.format_html">format_html</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.format_text">format_text</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.from_definition">from_definition</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.nominal">nominal</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.ops_check">ops_check</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.populate">populate</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Disposition.unexpected">unexpected</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.dispo.Dispositioner">Dispositioner</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Dispositioner.__init__">__init__</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Dispositioner.__post_init__">__post_init__</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.dispo.Dispositioner.do_dispositions">do_dispositions</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.dispo.PALETTE">PALETTE</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.dispo.dispo_method">dispo_method</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.dispo.get_dispo_joiner">get_dispo_joiner</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#data">Data</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.data">data</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.data.DISPO_CHOICE">DISPO_CHOICE</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.data.DISPO_CHOICE.ALL">ALL</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.data.DISPO_CHOICE.FIRST">FIRST</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.data.DISPO_CHOICE.LAST">LAST</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.data.DISPO_CHOICE.SEVERITY">SEVERITY</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#row-dispositions">Row dispositions</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.row_mixin">row_mixin</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.core.row_mixin.DexterRowMixin">DexterRowMixin</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.row_mixin.DexterRowMixin.add_dispo">add_dispo</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#tts_dexter.core.row_mixin.DexterRowMixin.add_dispo--parameters">Parameters</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.row_mixin.DexterRowMixin.choose_and_stamp">choose_and_stamp</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.row_mixin.DexterRowMixin.choose_dispo">choose_dispo</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#tts_dexter.core.row_mixin.DexterRowMixin.choose_dispo--parameters">Parameters</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.row_mixin.DexterRowMixin.new_dispo">new_dispo</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.core.row_mixin.DexterRowMixin.stamp">stamp</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#dispositioners">Dispositioners</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#eha">EHA</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.dispositioners.eha">eha</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.dispositioners.eha.DfCsvLadEhaDispositioner">DfCsvLadEhaDispositioner</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.dispositioners.eha.DfCsvLadEhaDispositioner.build_frame">build_frame</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#tts_dexter.dispositioners.eha.DfCsvLadEhaDispositioner.build_frame--parameters">Parameters</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#tts_dexter.dispositioners.eha.DfCsvLadEhaDispositioner.build_frame--returns">Returns</a>
+    </li>
+        </ul>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.dispositioners.eha.DfLadEhaDispositioner">DfLadEhaDispositioner</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.dispositioners.eha.LadEhaDispositioner">LadEhaDispositioner</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#evrs">EVRs</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.dispositioners.evrs">evrs</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.dispositioners.evrs.BulkEvrDispositioner">BulkEvrDispositioner</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.dispositioners.evrs.BulkEvrDispositioner.dispo_from_csv">dispo_from_csv</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.dispositioners.evrs.DfBulkEvrDispositioner">DfBulkEvrDispositioner</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#alarms">Alarms</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.dispositioners.alarms">alarms</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_dexter.dispositioners.alarms.AlarmDispositioner">AlarmDispositioner</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.dispositioners.alarms.AlarmDispositioner.dispo_red_alarm_summary">dispo_red_alarm_summary</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_dexter.dispositioners.alarms.AlarmDispositioner.dispo_yellow_alarm_summary">dispo_yellow_alarm_summary</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">tts_dexter</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">API reference</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="api-reference">API reference</h1>
+<h2 id="core">Core</h2>
+<h3 id="dexter">Dexter</h3>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="tts_dexter.core.dexter"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.core.dexter.Dexter" class="doc doc-heading">
+            <code>Dexter</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><span title="tts_data_utils.invulnerable_data_manager.invulnerable_data_manager.InvulnerableDataManager">InvulnerableDataManager</span></code></p>
+
+
+
+        <p>The central management class for the Dexter automation framework.</p>
+<p>Inherits from InvulnerableDataManager to provide separate fault tolerance
+for each individual test.
+This class is responsible for orchestrating the workflow of loading data,
+initializing specific disposition logic (via Dispositioners), executing those
+dispositions, and finally stamping the results back onto the data containers.</p>
+<p>Attributes:
+    DISPO_CHOICE (DISPO_CHOICE): The default strategy for selecting dispositions (e.g., ALL).
+    DISPO_FORMAT (DISPO_FORMAT): The default format for outputting dispositions (e.g., HTML).
+    DISPO_DEFAULT (Disposition): The default disposition to apply when no specific rule matches.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dexter.Dexter.disposition_all" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">disposition_all</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Executes the disposition logic for all registered dispositioners.</p>
+<p>Iterates through the list of initialized dispositioners and calls their
+<code>do_dispositions</code> method to evaluate rules against the loaded data.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dexter.Dexter.init_dispositioner" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">init_dispositioner</span><span class="p">(</span><span class="n">dispositioner_cls</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Instantiates and registers a new dispositioner.</p>
+<p>This method safely attempts to create an instance of the provided
+dispositioner class using <code>exec_invulnerable</code>. If successful, the
+instance is added to the internal list of active dispositioners.</p>
+<p>Args:
+    dispositioner_cls (class): The class of the dispositioner to initialize.
+                               Must accept the Dexter instance as an argument.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dexter.Dexter.stamp_all" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">stamp_all</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Applies the final dispositions to the data records.</p>
+<p>Iterates through all data containers managed by this Dexter instance and
+triggers their <code>stamp_all</code> method to format and attach the calculated
+dispositions (and severity statuses) to the individual data items.</p>
+<p>Stamps can be configured to show all disosition statuses, only the
+latest, only the first, or only the most severe.</p>
+<p>TO DO: Determine if we can remove this now that we've written stamp_all_to_outputs, which 
+added to enable a new strategy where we no longer edit inputs in place and instead
+make copies of them to be output. TBD whether some users will want to keep the old
+structure and others will take the new, but this might be retained for legacy reasons.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dexter.Dexter.stamp_all_to_outputs" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">stamp_all_to_outputs</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Copy-on-stamp variant of :meth:<a href="cci:1://file:///Users/muszynsk/projects/tt_studio/dev/tts_core/tts_dexter/src/tts_dexter/core/dexter.py:82:4-94:69">stamp_all</a>.</p>
+<p>For each input container/frame, this method:</p>
+<ul>
+<li>creates a copy of the input data,</li>
+<li>applies row-level stamping on the copy using the current
+  <code>dispo_choice</code> and <code>dispo_format</code>, and</li>
+<li>registers the stamped copy in :attr:<a href="cci:1://file:///Users/muszynsk/projects/tt_studio/dev/tts_core/tts_data_utils/src/tts_data_utils/invulnerable_data_manager/invulnerable_data_manager.py:95:4-98:36">all_output_data</a> under the
+  same name.</li>
+</ul>
+<p>The original input containers/frames are left unmodified.</p>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h3 id="dispositions">Dispositions</h3>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="tts_dexter.core.dispo"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.core.dispo.DISPO_FORMAT" class="doc doc-heading">
+            <code>DISPO_FORMAT</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><span title="enum.Enum">Enum</span></code></p>
+
+
+
+        <p>Enumeration of supported output formats for dispositions.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.core.dispo.DISPO_SEVERITY" class="doc doc-heading">
+            <code>DISPO_SEVERITY</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><span title="enum.Enum">Enum</span></code></p>
+
+
+
+        <p>Enumeration of disposition severity levels.</p>
+<p>Automatically configures default text and background colors based on the 
+severity name upon initialization.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.DISPO_SEVERITY.__init__" class="doc doc-heading">
+            <code class="highlight language-python"><span class="fm">__init__</span><span class="p">(</span><span class="n">value</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Initializes the severity level and assigns default colors.</p>
+<p>Args:
+    value: The auto-generated value for the Enum member.</p>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.core.dispo.Disposition" class="doc doc-heading">
+            <code>Disposition</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+
+        <p>Represents a single disposition outcome, including text content, severity, and styling.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.color" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">color</span></code>
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+      <small class="doc doc-label doc-label-writable"><code>writable</code></small>
+  </span>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>The text color for the disposition.</p>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.populated" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">populated</span></code>
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+  </span>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>bool: True if the disposition has been set, False otherwise.</p>
+
+    </div>
+
+</div>
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.benign" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">benign</span><span class="p">(</span><span class="n">text</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Sets the disposition to Benign (LOW severity).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.critical" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">critical</span><span class="p">(</span><span class="n">text</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Sets the disposition to Critical (VERY_HIGH severity).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.custom" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">custom</span><span class="p">(</span><span class="n">headline</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Sets a custom disposition by mapping a headline string to a predefined severity method.</p>
+<p>Args:
+    headline (str): One of 'Nominal', 'Expected', 'Benign', 'Ops Check', or 'Unexpected'.
+    text (str): The disposition message.</p>
+<p>Raises:
+    ValueError: If the headline is not one of the valid options.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.expected" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">expected</span><span class="p">(</span><span class="n">text</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Sets the disposition to Expected (LOW severity).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.format" class="doc doc-heading">
+            <code class="highlight language-python"><span class="nb">format</span><span class="p">(</span><span class="n">dispo_format</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Formats the disposition string for the specified output format.</p>
+<p>Args:
+    dispo_format (DISPO_FORMAT): The desired output format.</p>
+<p>Returns:
+    str or List[RichText]: The formatted disposition.</p>
+<p>Raises:
+    ValueError: If the format is not supported.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.format_excel" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">format_excel</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Formats the disposition as a list of RichText objects for Excel export.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.format_html" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">format_html</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Formats the disposition as an HTML string with inline styles.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.format_text" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">format_text</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Formats the disposition as a plain text string.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.from_definition" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">from_definition</span><span class="p">(</span><span class="n">headline</span><span class="p">,</span> <span class="n">text</span><span class="p">,</span> <span class="n">severity</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">bg_color</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-classmethod"><code>classmethod</code></small>
+  </span>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Factory method to create and populate a Disposition instance.</p>
+<p>Args:
+    headline (str): The disposition headline.
+    text (str): The disposition text.
+    severity (DISPO_SEVERITY): The severity level.
+    color (str or PALETTE, optional): Text color.
+    bg_color (str or PALETTE, optional): Background color.</p>
+<p>Returns:
+    Disposition: A populated Disposition object.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.nominal" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">nominal</span><span class="p">(</span><span class="n">text</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Sets the disposition to Nominal (NONE severity).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.ops_check" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">ops_check</span><span class="p">(</span><span class="n">text</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Sets the disposition to Ops Check (UNKNOWN severity).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.populate" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">populate</span><span class="p">(</span><span class="n">headline</span><span class="p">,</span> <span class="n">text</span><span class="p">,</span> <span class="n">severity</span><span class="p">,</span> <span class="n">bg_color</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Populates the disposition with specific details.</p>
+<p>Args:
+    headline (str): The short summary or title of the disposition (e.g., "Unexpected").
+    text (str): The detailed explanation of the disposition.
+    severity (DISPO_SEVERITY): The severity level associated with this finding.
+    bg_color (str or PALETTE, optional): Background color override.
+    color (str or PALETTE, optional): Text color override.</p>
+<p>Raises:
+    ValueError: If the disposition has already been populated.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Disposition.unexpected" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">unexpected</span><span class="p">(</span><span class="n">text</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Sets the disposition to Unexpected (HIGH severity).</p>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.core.dispo.Dispositioner" class="doc doc-heading">
+            <code>Dispositioner</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+
+        <p>Base class for defining groups of disposition logic.</p>
+<p>Subclasses should implement specific disposition methods decorated with 
+<code>@dispo_method</code>.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Dispositioner.__init__" class="doc doc-heading">
+            <code class="highlight language-python"><span class="fm">__init__</span><span class="p">(</span><span class="n">dex</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Args:
+    dex (Dexter): The parent Dexter manager instance.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Dispositioner.__post_init__" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">__post_init__</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Hook for post-initialization logic in subclasses.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.dispo.Dispositioner.do_dispositions" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">do_dispositions</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Executes all approved disposition methods defined in this class.</p>
+<p>Iterates over the class methods, checks for the <code>_is_approved_disposition</code>
+attribute set by the <code>@dispo_method</code> decorator, and runs them.</p>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.core.dispo.PALETTE" class="doc doc-heading">
+            <code>PALETTE</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><span title="enum.Enum">Enum</span></code></p>
+
+
+
+        <p>Enumeration of standard color codes used for disposition output styling.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="tts_dexter.core.dispo.dispo_method" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">dispo_method</span><span class="p">(</span><span class="n">required</span><span class="p">,</span> <span class="n">optional</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">batch</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">approved</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span></code>
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Decorator to register a method as an automated disposition logic unit.</p>
+<p>Handles retrieving necessary data containers from Dexter and passing them
+to the decorated method. Wraps execution in <code>invulnerable</code> to prevent
+single-failure crashes.</p>
+<p>Args:
+    required (list[str]): List of data container names required for this disposition.
+    optional (list[str], optional): List of optional data container names.
+    batch (str, optional): The name of the specific batcher to use. If None, uses all input data.
+    approved (bool, optional): Flag indicating if this disposition is approved for execution. 
+                               Defaults to True.</p>
+<p>Returns:
+    function: The wrapped function ready for execution by Dexter.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="tts_dexter.core.dispo.get_dispo_joiner" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">get_dispo_joiner</span><span class="p">(</span><span class="n">dispo_format</span><span class="p">)</span></code>
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+        <pre><code>Returns the appropriate string separator for joining multiple dispositions.
+
+Args:
+    dispo_format (DISPO_FORMAT): The target output format.
+
+Returns:
+    str: '&lt;br&gt;' for HTML, '
+</code></pre>
+<p>' for TEXT/EXCEL.</p>
+<pre><code>Raises:
+    ValueError: If the dispo_format is not recognized.
+</code></pre>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+</div><h3 id="data">Data</h3>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="tts_dexter.core.data"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.core.data.DISPO_CHOICE" class="doc doc-heading">
+            <code>DISPO_CHOICE</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><span title="enum.Enum">Enum</span></code></p>
+
+
+
+        <p>Enumeration defining strategies for selecting which disposition to display 
+when multiple dispositions are generated for a single data item.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h3 id="tts_dexter.core.data.DISPO_CHOICE.ALL" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">ALL</span> <span class="o">=</span> <span class="n">auto</span><span class="p">()</span></code>
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-class-attribute"><code>class-attribute</code></small>
+      <small class="doc doc-label doc-label-instance-attribute"><code>instance-attribute</code></small>
+  </span>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Include all generated dispositions in the output.</p>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h3 id="tts_dexter.core.data.DISPO_CHOICE.FIRST" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">FIRST</span> <span class="o">=</span> <span class="n">auto</span><span class="p">()</span></code>
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-class-attribute"><code>class-attribute</code></small>
+      <small class="doc doc-label doc-label-instance-attribute"><code>instance-attribute</code></small>
+  </span>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Select only the first disposition generated.</p>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h3 id="tts_dexter.core.data.DISPO_CHOICE.LAST" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">LAST</span> <span class="o">=</span> <span class="n">auto</span><span class="p">()</span></code>
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-class-attribute"><code>class-attribute</code></small>
+      <small class="doc doc-label doc-label-instance-attribute"><code>instance-attribute</code></small>
+  </span>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Select only the last disposition generated.</p>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h3 id="tts_dexter.core.data.DISPO_CHOICE.SEVERITY" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">SEVERITY</span> <span class="o">=</span> <span class="n">auto</span><span class="p">()</span></code>
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-class-attribute"><code>class-attribute</code></small>
+      <small class="doc doc-label doc-label-instance-attribute"><code>instance-attribute</code></small>
+  </span>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Select the single disposition with the highest severity level.</p>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h3 id="row-dispositions">Row dispositions</h3>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="tts_dexter.core.row_mixin"></a>
+    <div class="doc doc-contents first">
+
+        <p>Shared row-level disposition behavior for Dexter-compatible data rows.</p>
+<p>This mixin defines the minimal "Dexter row" contract used by dispositioners
+and Dexter itself. Any row object that:</p>
+<ul>
+<li>exposes a mutable <code>dispositions</code> list,</li>
+<li>defines a <code>default_dispo</code> attribute (or sets it to None), and</li>
+<li>provides a <code>DICT_STAMP_KEY</code> attribute pointing at the target stamp column,</li>
+</ul>
+<p>can inherit from :class:<code>DexterRowMixin</code> to gain <code>new_dispo</code>,
+<code>add_dispo</code>, <code>choose_dispo</code>, <code>choose_and_stamp</code>, and <code>stamp</code>.</p>
+<p>Current consumers include:</p>
+<ul>
+<li><code>tts_data_utils.core.data_item.DataItem</code> (via integration to be
+  added in later steps), and</li>
+<li>future <code>TtsRowSeries</code> implementations for <code>TtsDataFrame</code> rows.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.core.row_mixin.DexterRowMixin" class="doc doc-heading">
+            <code>DexterRowMixin</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+
+        <p>Mixin implementing the core Dexter disposition operations for a row.</p>
+<p>This is a direct extraction of the existing behavior on
+<code>DataItem</code> so that it can be shared with other row types
+(e.g., <code>TtsRowSeries</code>) without duplicating logic.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.row_mixin.DexterRowMixin.add_dispo" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">add_dispo</span><span class="p">(</span><span class="n">disposition</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Append an existing :class:<code>Disposition</code> to this row's list.</p>
+<h5 id="tts_dexter.core.row_mixin.DexterRowMixin.add_dispo--parameters">Parameters</h5>
+<p>disposition : Disposition
+    Disposition for whatever has happened to this row.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.row_mixin.DexterRowMixin.choose_and_stamp" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">choose_and_stamp</span><span class="p">(</span><span class="n">dispo_choice</span><span class="p">,</span> <span class="n">dispo_format</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Choose dispositions and stamp this row with a formatted value.</p>
+<p>This is the shared implementation of <code>DataItem.choose_and_stamp</code>.
+It calls :meth:<code>choose_dispo</code>, formats the selected dispositions,
+joins them appropriately for the target format, and delegates to
+:meth:<code>stamp</code> to write the result onto the row.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.row_mixin.DexterRowMixin.choose_dispo" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">choose_dispo</span><span class="p">(</span><span class="n">dispo_choice</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Select which disposition(s) to present for this row.</p>
+<h5 id="tts_dexter.core.row_mixin.DexterRowMixin.choose_dispo--parameters">Parameters</h5>
+<p>dispo_choice : DISPO_CHOICE
+    How to roll up multiple dispositions. Currently supports
+    FIRST, LAST, and ALL, matching existing <code>DataItem</code>
+    semantics. Other values will raise <code>ValueError</code>.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.row_mixin.DexterRowMixin.new_dispo" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">new_dispo</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Create, register, and return a new empty :class:<code>Disposition</code>.</p>
+<p>This mirrors the historical <code>DataItem.new_dispo</code> behavior.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.core.row_mixin.DexterRowMixin.stamp" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">stamp</span><span class="p">(</span><span class="n">dispo_value</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Write the disposition value into the host's source/stamp field.</p>
+<p>The host class is expected to implement the actual storage
+mechanism. For <code>DataItem</code> this means writing into
+<code>self.source[self.DICT_STAMP_KEY]</code>. For frame-backed rows
+(e.g., <code>TtsRowSeries</code>), this could write into the underlying
+DataFrame column indicated by <code>DICT_STAMP_KEY</code>.</p>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h2 id="dispositioners">Dispositioners</h2>
+<h3 id="eha">EHA</h3>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="tts_dexter.dispositioners.eha"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.dispositioners.eha.DfCsvLadEhaDispositioner" class="doc doc-heading">
+            <code>DfCsvLadEhaDispositioner</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="DfLadEhaDispositioner (tts_dexter.dispositioners.eha.DfLadEhaDispositioner)" href="#tts_dexter.dispositioners.eha.DfLadEhaDispositioner">DfLadEhaDispositioner</a></code></p>
+
+
+
+        <p>Extension of DfLadEhaDispositioner that knows how to build its own merged
+frame from a rules CSV and a raw actuals frame.</p>
+<p>Subclasses may override <code>NAME_COL</code>, <code>EU_COL</code>, and <code>DN_COL</code> to match
+the column names used by their telemetry query layer.</p>
+<p>Usage::</p>
+<pre><code>frame = MyDispositioner.build_frame(snapshot_csv, lad_chanvals)
+dex.all_input_data.set_data_one('lad_frame', frame)
+</code></pre>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.dispositioners.eha.DfCsvLadEhaDispositioner.build_frame" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">build_frame</span><span class="p">(</span><span class="n">snapshot_csv</span><span class="p">,</span> <span class="n">actuals_frame</span><span class="p">)</span></code>
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-classmethod"><code>classmethod</code></small>
+  </span>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Merge a rules CSV with actual chanvals into a disposition-ready TtsDataFrame.</p>
+<h5 id="tts_dexter.dispositioners.eha.DfCsvLadEhaDispositioner.build_frame--parameters">Parameters</h5>
+<p>snapshot_csv : str or Path
+    Procedure step CSV defining expected-value rules.  Must contain
+    columns <code>Channel ID</code>, <code>Data Type</code>, <code>Condition</code>,
+    <code>Expected Value</code>, <code>Tolerance</code>, <code>Headline (True)</code>,
+    <code>Disposition Message (True)</code>, <code>Headline (False)</code>,
+    <code>Disposition Message (False)</code>.
+actuals_frame : DataFrame-like
+    Telemetry frame whose column names match <code>cls.NAME_COL</code>,
+    <code>cls.EU_COL</code>, and <code>cls.DN_COL</code>.  One row per channel
+    (LAD query result).</p>
+<h5 id="tts_dexter.dispositioners.eha.DfCsvLadEhaDispositioner.build_frame--returns">Returns</h5>
+<p>TtsDataFrame
+    Merged frame ready to be registered on a Dexter instance as
+    <code>'lad_frame'</code> and passed to this dispositioner.</p>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.dispositioners.eha.DfLadEhaDispositioner" class="doc doc-heading">
+            <code>DfLadEhaDispositioner</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="Dispositioner (tts_dexter.core.dispo.Dispositioner)" href="#tts_dexter.core.dispo.Dispositioner">Dispositioner</a></code></p>
+
+
+
+        <p>DataFrame-aware dispositioner for Latest Available Data (LAD) EHA.</p>
+<p>Operates on a TtsDataFrame registered under the <code>'lad_frame'</code> data key.
+Each row must already contain merged autodisposition rules and actual chanval
+data (see :func:<code>make_lad_frame</code> in the test helpers).</p>
+<p>Applies the same comparison logic as :class:<code>LadEhaDispositioner</code> but
+iterates via <code>TtsRowSeries</code> rows so <code>new_dispo()</code> writes back to the
+parent frame through the standard <code>DexterRowMixin</code> contract.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.dispositioners.eha.LadEhaDispositioner" class="doc doc-heading">
+            <code>LadEhaDispositioner</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="Dispositioner (tts_dexter.core.dispo.Dispositioner)" href="#tts_dexter.core.dispo.Dispositioner">Dispositioner</a></code></p>
+
+
+
+        <p>Dispositioner for Latest Available Data (LAD) for EHA.</p>
+<p>This class loads disposition rules from a CSV file and evaluates them against
+EHA channel values. It supports various comparison operations including
+numerical thresholds (with tolerance) and status matching.</p>
+<p>It does not check all values like alarms, but only the latest state.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h3 id="evrs">EVRs</h3>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="tts_dexter.dispositioners.evrs"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.dispositioners.evrs.BulkEvrDispositioner" class="doc doc-heading">
+            <code>BulkEvrDispositioner</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="Dispositioner (tts_dexter.core.dispo.Dispositioner)" href="#tts_dexter.core.dispo.Dispositioner">Dispositioner</a></code></p>
+
+
+
+        <p>A dispositioner that applies bulk disposition rules to Event Records (EVRs) defined in a CSV file.</p>
+<p>This class provides a mechanism to load rules from an external CSV source and evaluate them against
+a collection of EVRs. It supports various matching strategies including exact string matching and
+regular expressions for both EVR names and messages.</p>
+<p>Attributes:
+    HANDLER_MAP (dict): A mapping for handlers (currently unused in this base implementation).
+                        Allows the developer to map specific cases to other methods within this
+                        class within their project adaptation layer in cases where these
+                        out-of-the-box dispositions are not enough.
+    CSV_FILEPATH (Path or None): The file path to the CSV containing the disposition rules. 
+                                 Subclasses must define this path.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.dispositioners.evrs.BulkEvrDispositioner.dispo_from_csv" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">dispo_from_csv</span><span class="p">(</span><span class="n">evrs</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Reads rules from the configured CSV file and applies matching dispositions to the provided EVRs.</p>
+<p>The method iterates through each row in the CSV, interprets the rule based on the 'Condition' column,
+and applies the corresponding 'Headline' and 'Disposition Message' to matching records in the <code>evrs</code> container.</p>
+<p>Supported 'Condition' types:
+- 'nameMatch': Requires an exact match of the EVR 'name'.
+- 'nameRegex': Matches the EVR 'name' against a regular expression.
+- 'messageRegex': Requires an exact match of the EVR 'name', and validates the 'message' against a regex.
+- 'bothRegex': Validates both the EVR 'name' and 'message' against regular expressions.</p>
+<p>Args:
+    evrs (DataContainer): A container of EVR data objects to be processed.</p>
+<p>Raises:
+    Exception: If a rule in the CSV specifies a 'Condition' that is not recognized.</p>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.dispositioners.evrs.DfBulkEvrDispositioner" class="doc doc-heading">
+            <code>DfBulkEvrDispositioner</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="Dispositioner (tts_dexter.core.dispo.Dispositioner)" href="#tts_dexter.core.dispo.Dispositioner">Dispositioner</a></code></p>
+
+
+
+        <p>DataFrame-aware dispositioner for EVRs.</p>
+<p>Operates on a TtsDataFrame registered under the <code>'evr_frame'</code> data key.
+Reads rules from :attr:<code>CSV_FILEPATH</code> and applies matching dispositions by
+iterating all rows and checking each rule inline.  This avoids the
+parent-frame tracking issue that would arise from filtering the frame before
+iterating (rows from a filtered sub-frame point to the sub-frame, not the
+original).</p>
+<p>Supports the same <code>Condition</code> types as :class:<code>BulkEvrDispositioner</code>:
+<code>nameMatch</code>, <code>nameRegex</code>, <code>messageRegex</code>, and <code>bothRegex</code>.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h3 id="alarms">Alarms</h3>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="tts_dexter.dispositioners.alarms"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_dexter.dispositioners.alarms.AlarmDispositioner" class="doc doc-heading">
+            <code>AlarmDispositioner</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="Dispositioner (tts_dexter.core.dispo.Dispositioner)" href="#tts_dexter.core.dispo.Dispositioner">Dispositioner</a></code></p>
+
+
+
+        <p>A placeholder dispositioner for handling alarm summaries.</p>
+<p>This class is intended to implement disposition logic for Red and Yellow alarm summaries.
+Currently, no common patterns have been identified, so the methods serve as stubs for future implementation.</p>
+<p>Attributes:
+    CSV_FILEPATH (Path or None): Path to a configuration file (currently None).</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.dispositioners.alarms.AlarmDispositioner.dispo_red_alarm_summary" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">dispo_red_alarm_summary</span><span class="p">(</span><span class="n">alarms</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Placeholder method for dispositioning Red Alarm Summary data.</p>
+<p>Args:
+    evrs (DataContainer): Container holding the 'Red Alarm Summary' data.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_dexter.dispositioners.alarms.AlarmDispositioner.dispo_yellow_alarm_summary" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">dispo_yellow_alarm_summary</span><span class="p">(</span><span class="n">alarms</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Placeholder method for dispositioning Yellow Alarm Summary data.</p>
+<p>Args:
+    evrs (DataContainer): Container holding the 'Yellow Alarm Summary' data.</p>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><hr />
+<p><a href="https://github.com/NASA-JPL-Teamtools-Studio/tts_dexter/blob/muszynsk/dexter-ci-docs/docs/api.md" target="_blank" rel="noopener noreferrer">Edit/Comment on GitHub</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href=".." class="btn btn-neutral float-left" title="Home"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href=".." style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+<style>
+.tts-version-selector { margin: 0.75em 0.809em; }
+.tts-version-selector label { display: block; font-size: 80%; color: #d9d9d9; margin-bottom: 0.25em; }
+.tts-version-selector select { width: 100%; }
+</style>
+<script>
+(function () {
+  var meta = document.querySelector('meta[name="tts-page-url"]');
+  var mount = document.querySelector('.wy-side-nav-search');
+  if (!meta || !mount || typeof fetch !== 'function') return;
+  var pageUrl = meta.getAttribute('content');
+  var path = window.location.pathname;
+  if (pageUrl && path.slice(-pageUrl.length) !== pageUrl) return;
+  var refBase = pageUrl ? path.slice(0, path.length - pageUrl.length) : path;
+  var parts = refBase.replace(/\/$/, '').split('/');
+  var currentFolder = parts.pop();
+  var rootUrl = parts.join('/') + '/';
+
+  fetch(rootUrl + 'manifest.json').then(function (response) {
+    if (!response.ok) throw new Error('no manifest');
+    return response.json();
+  }).then(function (manifest) {
+    var folders = Object.keys(manifest).sort(function (a, b) {
+      return manifest[a].ref.localeCompare(manifest[b].ref);
+    });
+    if (folders.indexOf(currentFolder) === -1) return;
+
+    var wrapper = document.createElement('div');
+    wrapper.className = 'tts-version-selector';
+    var label = document.createElement('label');
+    label.textContent = "Version";
+    var select = document.createElement('select');
+    select.setAttribute('aria-label', "Version");
+    folders.forEach(function (folder) {
+      var option = document.createElement('option');
+      option.value = folder;
+      option.textContent = manifest[folder].ref;
+      option.selected = folder === currentFolder;
+      select.appendChild(option);
+    });
+    select.addEventListener('change', function () {
+      var folder = select.value;
+      var indexUrl = rootUrl + folder + '/';
+      var target = indexUrl + pageUrl;
+      fetch(target, { method: 'HEAD' }).then(function (response) {
+        window.location.href = response.ok ? target : indexUrl;
+      }, function () {
+        window.location.href = indexUrl;
+      });
+    });
+    wrapper.appendChild(label);
+    wrapper.appendChild(select);
+    mount.appendChild(wrapper);
+  }).catch(function () {});
+})();
+</script>
+</body>
+</html>
