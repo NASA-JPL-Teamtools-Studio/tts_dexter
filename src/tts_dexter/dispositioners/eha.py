@@ -106,7 +106,7 @@ class DfLadEhaDispositioner(Dispositioner):
     data (see :func:`make_lad_frame` in the test helpers).
 
     Applies the same comparison logic as :class:`LadEhaDispositioner` but
-    iterates via ``TtsRowSeries`` rows so ``new_dispo()`` writes back to the
+    iterates via ``TtsRowSeries`` rows so ``dexter.new_dispo()`` writes back to the
     parent frame through the standard ``DexterRowMixin`` contract.
     """
     HANDLER_MAP = {}
@@ -130,7 +130,7 @@ class DfLadEhaDispositioner(Dispositioner):
 
             actual_raw = row['Actual Value']
             if actual_raw == 'Not Present':
-                row.new_dispo().custom('Ops Check', 'Chanval Not Present')
+                row.dexter.new_dispo().custom('Ops Check', 'Chanval Not Present')
                 continue
 
             try:
@@ -156,9 +156,9 @@ class DfLadEhaDispositioner(Dispositioner):
                 comparison = COMPARITORS[condition](actual_value, expected_value, tolerance)
 
             if comparison:
-                row.new_dispo().custom(row['Headline (True)'], row['Disposition Message (True)'])
+                row.dexter.new_dispo().custom(row['Headline (True)'], row['Disposition Message (True)'])
             else:
-                row.new_dispo().custom(row['Headline (False)'], row['Disposition Message (False)'])
+                row.dexter.new_dispo().custom(row['Headline (False)'], row['Disposition Message (False)'])
 
 
 class DfCsvLadEhaDispositioner(DfLadEhaDispositioner):
