@@ -1,0 +1,2386 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-09T23:37:20Z",
+  "metrics": {
+    "_totals": {
+      "CONFIDENCE.HIGH": 90,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 90,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 1991,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 1,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/core/__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 0,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/core/data.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 19,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/core/dexter.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 98,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/core/dispo.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 353,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/core/frame_accessor.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 55,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/core/row_mixin.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 87,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/dispositioners/__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 0,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/dispositioners/alarms.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 30,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/dispositioners/eha.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 184,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/dispositioners/evrs.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 98,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 0,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/df_test_helpers.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 102,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/test_dex.py": {
+      "CONFIDENCE.HIGH": 16,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 16,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 150,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/test_diff_dexter_counts.py": {
+      "CONFIDENCE.HIGH": 2,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 2,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 13,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py": {
+      "CONFIDENCE.HIGH": 12,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 12,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 102,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py": {
+      "CONFIDENCE.HIGH": 12,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 12,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 132,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py": {
+      "CONFIDENCE.HIGH": 12,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 12,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 108,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py": {
+      "CONFIDENCE.HIGH": 12,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 12,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 144,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/test_eha_bulk_dispo_stats_and_dn_str_df.py": {
+      "CONFIDENCE.HIGH": 8,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 8,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 66,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/test_evr_bulk_dispo.py": {
+      "CONFIDENCE.HIGH": 4,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 4,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 58,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/test_evr_bulk_dispo_df.py": {
+      "CONFIDENCE.HIGH": 4,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 4,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 50,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/test_frame_dispositions.py": {
+      "CONFIDENCE.HIGH": 5,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 5,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 50,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "src/tts_dexter/test/test_stamp_and_format.py": {
+      "CONFIDENCE.HIGH": 3,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 3,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 91,
+      "nosec": 0,
+      "skipped_tests": 0
+    }
+  },
+  "results": [
+    {
+      "code": "125 def test_dex_creation(dex_empty):\n126     assert dex_empty\n127     \n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 126,
+      "line_range": [
+        126
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "129     dex_basic_dispositionable.disposition_all()\n130     assert True\n131     \n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 130,
+      "line_range": [
+        130
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "133     dex_basic_dispositionable.stamp_all()\n134     assert True\n135     \n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 134,
+      "line_range": [
+        134
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "137     batch_data = dex_batched.get_batcher('zero_batch').batches[0].get_data('test_data')\n138     assert(len(batch_data.source)) == 1\n139     batch_data = dex_batched.get_batcher('time_batch').batches[0].get_data('test_data')\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 138,
+      "line_range": [
+        138
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "139     batch_data = dex_batched.get_batcher('time_batch').batches[0].get_data('test_data')\n140     assert(len(batch_data.source)) == 1\n141     batch_data = dex_batched.get_batcher('time_batch').batches[1].get_data('test_data')\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 140,
+      "line_range": [
+        140
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "141     batch_data = dex_batched.get_batcher('time_batch').batches[1].get_data('test_data')\n142     assert(len(batch_data.source)) == 2\n143     batch_data = dex_batched.get_batcher('time_batch').batches[2].get_data('test_data')\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 142,
+      "line_range": [
+        142
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "143     batch_data = dex_batched.get_batcher('time_batch').batches[2].get_data('test_data')\n144     assert(len(batch_data.source)) == 2\n145     \n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 144,
+      "line_range": [
+        144
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "152     clear_global_invulnerable()\n153     assert True\n154 \n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 153,
+      "line_range": [
+        153
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "161     # Outputs should be populated\n162     assert outputs\n163     # all_output_data is an AllDataBatch; ensure its internal map is non-empty\n164     assert dex_basic_dispositionable.all_output_data.data_map\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 162,
+      "line_range": [
+        162,
+        163
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "163     # all_output_data is an AllDataBatch; ensure its internal map is non-empty\n164     assert dex_basic_dispositionable.all_output_data.data_map\n165 \n166     # Original inputs still exist and are distinct objects\n167     input_container = dex_basic_dispositionable.get_input_data(\"test_data\")\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 164,
+      "line_range": [
+        164,
+        165,
+        166
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "168     output_container = dex_basic_dispositionable.get_output_data(\"test_data\")\n169     assert input_container is not output_container\n170 \n171     # Output container should have dispositions stamped\n172     # We don't assert specific string formatting here, just presence\n173     assert any(\"disposition\" in r.source for r in output_container.records)\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 169,
+      "line_range": [
+        169,
+        170,
+        171,
+        172
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "172     # We don't assert specific string formatting here, just presence\n173     assert any(\"disposition\" in r.source for r in output_container.records)\n174 \n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 173,
+      "line_range": [
+        173
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "209 \n210     assert input_name in outputs\n211     out_frame = outputs[input_name]\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 210,
+      "line_range": [
+        210
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "213     # Input and output must be distinct objects\n214     assert out_frame is not frame\n215 \n216     # Disposition column should exist and be populated for all rows\n217     assert \"disposition\" in out_frame.columns\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 214,
+      "line_range": [
+        214,
+        215,
+        216
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "216     # Disposition column should exist and be populated for all rows\n217     assert \"disposition\" in out_frame.columns\n218     assert out_frame[\"disposition\"].notna().all()\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 217,
+      "line_range": [
+        217
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "217     assert \"disposition\" in out_frame.columns\n218     assert out_frame[\"disposition\"].notna().all()\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_dex.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 218,
+      "line_range": [
+        218
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "17     actual_diff = left.diff(right)\n18     assert len(actual_diff.is_same()) == 5115\n19     assert len(actual_diff.not_same()) == 19\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_diff_dexter_counts.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 18,
+      "line_range": [
+        18
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "18     assert len(actual_diff.is_same()) == 5115\n19     assert len(actual_diff.not_same()) == 19\n",
+      "col_offset": 4,
+      "filename": "src/tts_dexter/test/test_diff_dexter_counts.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 19,
+      "line_range": [
+        19
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "36     def test_gt(self, dex_output):\n37         assert rows_for(dex_output, 'GT-001') == [\n38             ('-1', -2, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not greater than -1</p>'),\n39             ('-1', -1, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not greater than -1</p>'),\n40             ('-1',  1, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is greater than -1</p>'),\n41         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 37,
+      "line_range": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "43     def test_lt(self, dex_output):\n44         assert rows_for(dex_output, 'LT-001') == [\n45             ('1', 0, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is less than 1</p>'),\n46             ('1', 1, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not less than 1</p>'),\n47             ('1', 2, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not less than 1</p>'),\n48         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 44,
+      "line_range": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "50     def test_gte(self, dex_output):\n51         assert rows_for(dex_output, 'GTE-001') == [\n52             ('-1', -2, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not greater than or equal to -1</p>'),\n53             ('-1', -1, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is greater than or equal to -1</p>'),\n54             ('-1',  1, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is greater than or equal to -1</p>'),\n55         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 51,
+      "line_range": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "57     def test_lte(self, dex_output):\n58         assert rows_for(dex_output, 'LTE-001') == [\n59             ('1', 0, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is less than or equal to 1</p>'),\n60             ('1', 1, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is less than or equal to 1</p>'),\n61             ('1', 2, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not less than or equal to 1</p>'),\n62         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 58,
+      "line_range": [
+        58,
+        59,
+        60,
+        61
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "64     def test_eq(self, dex_output):\n65         assert rows_for(dex_output, 'EQ-001') == [\n66             ('1', 1, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is equal to 1</p>'),\n67             ('1', 2, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not equal to 1</p>'),\n68         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 65,
+      "line_range": [
+        65,
+        66,
+        67
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "70     def test_ne(self, dex_output):\n71         assert rows_for(dex_output, 'NE-001') == [\n72             ('1', 1, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is equal to 1</p>'),\n73             ('1', 2, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is not equal to 1</p>'),\n74         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 71,
+      "line_range": [
+        71,
+        72,
+        73
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "76     def test_range_neither_inclusive(self, dex_output):\n77         assert rows_for(dex_output, 'RANGE-001') == [\n78             ('(-1,1)', -2, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1 (non-inclusive)</p>'),\n79             ('(-1,1)', -1, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1 (non-inclusive)</p>'),\n80             ('(-1,1)',  0, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1 (non-inclusive)</p>'),\n81             ('(-1,1)',  1, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1 (non-inclusive)</p>'),\n82             ('(-1,1)',  2, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1 (non-inclusive)</p>'),\n83         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 77,
+      "line_range": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "85     def test_range_upper_only_exclusive(self, dex_output):\n86         assert rows_for(dex_output, 'RANGE-002') == [\n87             ('(-1,1]', -2, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1 (upper-only inclusive)</p>'),\n88             ('(-1,1]', -1, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1 (upper-only inclusive)</p>'),\n89             ('(-1,1]',  0, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between 1 and 1 (upper-only inclusive)</p>'),\n90             ('(-1,1]',  1, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between 1 and 1 (upper-only inclusive)</p>'),\n91             ('(-1,1]',  2, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1 (upper-only inclusive)</p>'),\n92         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 86,
+      "line_range": [
+        86,
+        87,
+        88,
+        89,
+        90,
+        91
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "94     def test_range_lower_only_exclusive(self, dex_output):\n95         assert rows_for(dex_output, 'RANGE-003') == [\n96             ('[-1,1)', -2, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1 (lower-only inclusive)</p>'),\n97             ('[-1,1)', -1, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1 (lower-only inclusive)</p>'),\n98             ('[-1,1)',  0, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1 (lower-only inclusive)</p>'),\n99             ('[-1,1)',  1, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1 (lower-only inclusive)</p>'),\n100             ('[-1,1)',  2, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1 (lower-only inclusive)</p>'),\n101         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 95,
+      "line_range": [
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "103     def test_range_both_inclusive(self, dex_output):\n104         assert rows_for(dex_output, 'RANGE-004') == [\n105             ('[-10,10]', -11, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -10 and 10 (inclusive)</p>'),\n106             ('[-10,10]', -10, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -10 and 10 (inclusive)</p>'),\n107             ('[-10,10]',   0, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -10 and 10 (inclusive)</p>'),\n108             ('[-10,10]',  10, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -10 and 10 (inclusive)</p>'),\n109             ('[-10,10]',  11, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -10 and 10 (inclusive)</p>'),\n110         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 104,
+      "line_range": [
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "112     def test_range_same_value_inclusive(self, dex_output):\n113         assert rows_for(dex_output, 'RANGE-005') == [\n114             ('[5,5]', 4, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 5 and 5 (inclusve). Equivalent to eq 5</p>'),\n115             ('[5,5]', 5, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between 5 and 5 (inclusve). Equivalent to eq 5</p>'),\n116             ('[5,5]', 6, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 5 and 5 (inclusve). Equivalent to eq 5</p>'),\n117         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 113,
+      "line_range": [
+        113,
+        114,
+        115,
+        116
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "119     def test_range_same_non_value_inclusive(self, dex_output):\n120         assert rows_for(dex_output, 'RANGE-006') == [\n121             ('(5,5)', 4, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 5 and 5 (non-inclusve). Should never be true</p>'),\n122             ('(5,5)', 5, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 5 and 5 (non-inclusve). Should never be true</p>'),\n123             ('(5,5)', 6, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 5 and 5 (non-inclusve). Should never be true</p>'),\n124         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 120,
+      "line_range": [
+        120,
+        121,
+        122,
+        123
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "36     def test_gt(self, dex_output):\n37         assert rows_for(dex_output, 'GT-002') == [\n38             ('-1', -1.01,  '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not greater than -1 within 1e-3</p>'),\n39             ('-1', -1.001, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not greater than -1 within 1e-3</p>'),\n40             ('-1', -1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is greater than -1 within 1e-3</p>'),\n41             ('-1', -0.999, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is greater than -1 within 1e-3</p>'),\n42             ('-1', -0.99,  '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is greater than -1 within 1e-3</p>'),\n43         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 37,
+      "line_range": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "45     def test_lt(self, dex_output):\n46         assert rows_for(dex_output, 'LT-002') == [\n47             ('1', 0.99,  '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is less than 1 within 1e-3</p>'),\n48             ('1', 0.999, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is less than 1 within 1e-3</p>'),\n49             ('1', 1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is less than 1 within 1e-3</p>'),\n50             ('1', 1.001, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not less than 1 within 1e-3</p>'),\n51             ('1', 1.01,  '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not less than 1 within 1e-3</p>'),\n52         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 46,
+      "line_range": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "54     def test_gte(self, dex_output):\n55         assert rows_for(dex_output, 'GTE-002') == [\n56             ('-1', -1.01,  '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not greater than or equal to -1 within 1e-3</p>'),\n57             ('-1', -1.001, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is greater than or equal to -1 within 1e-3</p>'),\n58             ('-1', -1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is greater than or equal to -1 within 1e-3</p>'),\n59             ('-1', -0.999, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is greater than or equal to -1 within 1e-3</p>'),\n60             ('-1', -0.99,  '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is greater than or equal to -1 within 1e-3</p>'),\n61         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 55,
+      "line_range": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "63     def test_lte(self, dex_output):\n64         assert rows_for(dex_output, 'LTE-002') == [\n65             ('1', 0.99,  '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is less than or equal to 1 within 1e-3</p>'),\n66             ('1', 0.999, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is less than or equal to 1 within 1e-3</p>'),\n67             ('1', 1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is less than or equal to 1 within 1e-3</p>'),\n68             ('1', 1.001, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is less than or equal to 1 within 1e-3</p>'),\n69             ('1', 1.01,  '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not less than or equal to 1 within 1e-3</p>'),\n70         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 64,
+      "line_range": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "72     def test_eq(self, dex_output):\n73         assert rows_for(dex_output, 'EQ-002') == [\n74             ('2', 1.998, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not equal to 1 within 1e-3</p>'),\n75             ('2', 1.999, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is equal to 1 within 1e-3</p>'),\n76             ('2', 2.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is equal to 1 within 1e-3</p>'),\n77             ('2', 2.001, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is equal to 1 within 1e-3</p>'),\n78             ('2', 2.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not equal to 1 within 1e-3</p>'),\n79         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 73,
+      "line_range": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "81     def test_ne(self, dex_output):\n82         assert rows_for(dex_output, 'NE-002') == [\n83             ('2', 1.998, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is not equal to 1 within 1e-3</p>'),\n84             ('2', 1.999, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is equal to 1 within 1e-3</p>'),\n85             ('2', 2.0,   '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is equal to 1 within 1e-3</p>'),\n86             ('2', 2.001, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is equal to 1 within 1e-3</p>'),\n87             ('2', 2.002, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is not equal to 1 within 1e-3</p>'),\n88         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 82,
+      "line_range": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "90     def test_range_neither_inclusive(self, dex_output):\n91         assert rows_for(dex_output, 'RANGE-007') == [\n92             ('(-1,1)', -1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (non-inclusive)</p>'),\n93             ('(-1,1)', -1.001, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (non-inclusive)</p>'),\n94             ('(-1,1)', -1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (non-inclusive)</p>'),\n95             ('(-1,1)',  0.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (non-inclusive)</p>'),\n96             ('(-1,1)',  1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (non-inclusive)</p>'),\n97             ('(-1,1)',  1.001, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (non-inclusive)</p>'),\n98             ('(-1,1)',  1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (non-inclusive)</p>'),\n99         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 91,
+      "line_range": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "101     def test_range_upper_only_inclusive(self, dex_output):\n102         assert rows_for(dex_output, 'RANGE-008') == [\n103             ('(-1,1]', -1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (upper-only inclusive)</p>'),\n104             ('(-1,1]', -1.001, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (upper-only inclusive)</p>'),\n105             ('(-1,1]', -1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (upper-only inclusive)</p>'),\n106             ('(-1,1]',  0.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (upper-only inclusive)</p>'),\n107             ('(-1,1]',  1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (upper-only inclusive)</p>'),\n108             ('(-1,1]',  1.001, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (upper-only inclusive)</p>'),\n109             ('(-1,1]',  1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (upper-only inclusive)</p>'),\n110         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 102,
+      "line_range": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "112     def test_range_lower_only_inclusive(self, dex_output):\n113         assert rows_for(dex_output, 'RANGE-009') == [\n114             ('[-1,1)', -1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (lower-only inclusive)</p>'),\n115             ('[-1,1)', -1.001, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (lower-only inclusive)</p>'),\n116             ('[-1,1)', -1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (lower-only inclusive)</p>'),\n117             ('[-1,1)',  0.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (lower-only inclusive)</p>'),\n118             ('[-1,1)',  1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (lower-only inclusive)</p>'),\n119             ('[-1,1)',  1.001, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (lower-only inclusive)</p>'),\n120             ('[-1,1)',  1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (lower-only inclusive)</p>'),\n121         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 113,
+      "line_range": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "123     def test_range_both_inclusive(self, dex_output):\n124         assert rows_for(dex_output, 'RANGE-010') == [\n125             ('[-1,1]', -1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (inclusive)</p>'),\n126             ('[-1,1]', -1.001, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (inclusive)</p>'),\n127             ('[-1,1]', -1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (inclusive)</p>'),\n128             ('[-1,1]',  0.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (inclusive)</p>'),\n129             ('[-1,1]',  1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (inclusive)</p>'),\n130             ('[-1,1]',  1.001, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between -1 and 1  within 1e-3 (inclusive)</p>'),\n131             ('[-1,1]',  1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between -1 and 1  within 1e-3 (inclusive)</p>'),\n132         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 124,
+      "line_range": [
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "134     def test_range_same_value_inclusive(self, dex_output):\n135         assert rows_for(dex_output, 'RANGE-011') == [\n136             ('[1,1]', -1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1  within 1e-3 (inclusve). Equivalent to eq 1</p>'),\n137             ('[1,1]', -1.001, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1  within 1e-3 (inclusve). Equivalent to eq 1</p>'),\n138             ('[1,1]', -1.0,   '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1  within 1e-3 (inclusve). Equivalent to eq 1</p>'),\n139             ('[1,1]',  0.0,   '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1  within 1e-3 (inclusve). Equivalent to eq 1</p>'),\n140             ('[1,1]',  1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between 11 and 1  within 1e-3 (inclusve). Equivalent to eq 1</p>'),\n141             ('[1,1]',  1.001, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between 11 and 1  within 1e-3 (inclusve). Equivalent to eq 1</p>'),\n142             ('[1,1]',  1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1  within 1e-3 (inclusve). Equivalent to eq 1</p>'),\n143         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 135,
+      "line_range": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "145     def test_range_same_value_non_inclusive(self, dex_output):\n146         assert rows_for(dex_output, 'RANGE-012') == [\n147             ('(1,1)', -1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1  within 1e-3 (non-inclusve).</p>'),\n148             ('(1,1)', -1.001, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1  within 1e-3 (non-inclusve).</p>'),\n149             ('(1,1)', -1.0,   '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1  within 1e-3 (non-inclusve).</p>'),\n150             ('(1,1)',  0.0,   '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1  within 1e-3 (non-inclusve).</p>'),\n151             ('(1,1)',  1.0,   '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN chanval is between 1 and 1  within 1e-3 (non-inclusve).</p>'),\n152             ('(1,1)',  1.001, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1  within 1e-3 (non-inclusve).</p>'),\n153             ('(1,1)',  1.002, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN chanval is not between 1 and 1  within 1e-3 (non-inclusve).</p>'),\n154         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_dn_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 146,
+      "line_range": [
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "36     def test_gt(self, dex_output):\n37         assert rows_for(dex_output, 'GT-003') == [\n38             ('-1.234567', -1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not greater than -1.234567</p>'),\n39             ('-1.234567', -1.234567, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not greater than -1.234567</p>'),\n40             ('-1.234567', -1.234566, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is greater than -1.234567</p>'),\n41         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 37,
+      "line_range": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "43     def test_lt(self, dex_output):\n44         assert rows_for(dex_output, 'LT-003') == [\n45             ('1.234567', 1.234566, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than 1.234567</p>'),\n46             ('1.234567', 1.234567, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not less than 1.234567</p>'),\n47             ('1.234567', 1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not less than 1.234567</p>'),\n48         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 44,
+      "line_range": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "50     def test_gte(self, dex_output):\n51         assert rows_for(dex_output, 'GTE-003') == [\n52             ('-1.234567', -1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not greater than or equal to -1.234567</p>'),\n53             ('-1.234567', -1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is greater than or equal to -1.234567</p>'),\n54             ('-1.234567', -1.234566, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is greater than or equal to -1.234567</p>'),\n55         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 51,
+      "line_range": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "57     def test_lte(self, dex_output):\n58         assert rows_for(dex_output, 'LTE-003') == [\n59             ('1.234567', 1.234566, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than or equal to 1.234567</p>'),\n60             ('1.234567', 1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than or equal to 1.234567</p>'),\n61             ('1.234567', 1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not less than or equal to 1.234567</p>'),\n62         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 58,
+      "line_range": [
+        58,
+        59,
+        60,
+        61
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "64     def test_eq(self, dex_output):\n65         assert rows_for(dex_output, 'EQ-003') == [\n66             ('1.234567', 1.234566, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not equal to 1.234567</p>'),\n67             ('1.234567', 1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is equal to 1.234567</p>'),\n68             ('1.234567', 1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not equal to 1.234567</p>'),\n69         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 65,
+      "line_range": [
+        65,
+        66,
+        67,
+        68
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "71     def test_ne(self, dex_output):\n72         assert rows_for(dex_output, 'NE-003') == [\n73             ('1.234567', 1.234566, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is not equal to 1.234567</p>'),\n74             ('1.234567', 1.234567, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is equal to 1.234567</p>'),\n75             ('1.234567', 1.234568, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is not equal to 1.234567</p>'),\n76         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 72,
+      "line_range": [
+        72,
+        73,
+        74,
+        75
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "78     def test_range_neither_inclusive(self, dex_output):\n79         assert rows_for(dex_output, 'RANGE-013') == [\n80             ('(-1.234567,1.234567)', -1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567 (non-inclusive)</p>'),\n81             ('(-1.234567,1.234567)', -1.234567, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567 (non-inclusive)</p>'),\n82             ('(-1.234567,1.234567)',  0.0,      '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567 (non-inclusive)</p>'),\n83             ('(-1.234567,1.234567)',  1.234567, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567 (non-inclusive)</p>'),\n84             ('(-1.234567,1.234567)',  1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567 (non-inclusive)</p>'),\n85         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 79,
+      "line_range": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "87     def test_range_upper_only_exclusive(self, dex_output):\n88         assert rows_for(dex_output, 'RANGE-014') == [\n89             ('(-1.234567,1.234567]', -1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567 (upper-only inclusive)</p>'),\n90             ('(-1.234567,1.234567]', -1.234567, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567 (upper-only inclusive)</p>'),\n91             ('(-1.234567,1.234567]',  0.0,      '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between 1.234567 and 1.234567 (upper-only inclusive)</p>'),\n92             ('(-1.234567,1.234567]',  1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between 1.234567 and 1.234567 (upper-only inclusive)</p>'),\n93             ('(-1.234567,1.234567]',  1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567 (upper-only inclusive)</p>'),\n94         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 88,
+      "line_range": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "96     def test_range_lower_only_exclusive(self, dex_output):\n97         assert rows_for(dex_output, 'RANGE-015') == [\n98             ('[-1.234567,1.234567)', -1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567 (lower-only inclusive)</p>'),\n99             ('[-1.234567,1.234567)', -1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567 (lower-only inclusive)</p>'),\n100             ('[-1.234567,1.234567)',  0.0,      '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567 (lower-only inclusive)</p>'),\n101             ('[-1.234567,1.234567)',  1.234567, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567 (lower-only inclusive)</p>'),\n102             ('[-1.234567,1.234567)',  1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567 (lower-only inclusive)</p>'),\n103         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 97,
+      "line_range": [
+        97,
+        98,
+        99,
+        100,
+        101,
+        102
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "105     def test_range_both_inclusive(self, dex_output):\n106         assert rows_for(dex_output, 'RANGE-016') == [\n107             ('[-1.234567,1.234567]', -1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567 (inclusive)</p>'),\n108             ('[-1.234567,1.234567]', -1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567 (inclusive)</p>'),\n109             ('[-1.234567,1.234567]',  0.0,      '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567 (inclusive)</p>'),\n110             ('[-1.234567,1.234567]',  1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567 (inclusive)</p>'),\n111             ('[-1.234567,1.234567]',  1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567 (inclusive)</p>'),\n112         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 106,
+      "line_range": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "114     def test_range_same_value_inclusive(self, dex_output):\n115         assert rows_for(dex_output, 'RANGE-017') == [\n116             ('[-1.234567,-1.234567]', -1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and -1.234567 (inclusve). Equivalent to eq -1.234567</p>'),\n117             ('[-1.234567,-1.234567]', -1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and -1.234567 (inclusve). Equivalent to eq -1.234567</p>'),\n118             ('[-1.234567,-1.234567]',  0.0,      '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and -1.234567 (inclusve). Equivalent to eq -1.234567</p>'),\n119             ('[-1.234567,-1.234567]',  1.234567, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and -1.234567 (inclusve). Equivalent to eq -1.234567</p>'),\n120             ('[-1.234567,-1.234567]',  1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and -1.234567 (inclusve). Equivalent to eq -1.234567</p>'),\n121         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 115,
+      "line_range": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "123     def test_range_same_non_value_inclusive(self, dex_output):\n124         assert rows_for(dex_output, 'RANGE-018') == [\n125             ('(-1.234567,-1.234567)', -1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and -1.234567 (non-inclusve). Should always trigger</p>'),\n126             ('(-1.234567,-1.234567)', -1.234567, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and -1.234567 (non-inclusve). Should always trigger</p>'),\n127             ('(-1.234567,-1.234567)',  0.0,      '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and -1.234567 (non-inclusve). Should always trigger</p>'),\n128             ('(-1.234567,-1.234567)',  1.234567, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and -1.234567 (non-inclusve). Should always trigger</p>'),\n129             ('(-1.234567,-1.234567)',  1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and -1.234567 (non-inclusve). Should always trigger</p>'),\n130         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_no_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 124,
+      "line_range": [
+        124,
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "36     def test_gt(self, dex_output):\n37         assert rows_for(dex_output, 'GT-004') == [\n38             ('-1.234567', -1.2347,    '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not greater than -1.234567 within 1e-6</p>'),\n39             ('-1.234567', -1.234569,  '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not greater than -1.234567 within 1e-6</p>'),\n40             ('-1.234567', -1.234568,  '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not greater than -1.234567 within 1e-6</p>'),\n41             ('-1.234567', -1.234567,  '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is greater than -1.234567 within 1e-6</p>'),\n42             ('-1.234567', -1.234566,  '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is greater than -1.234567 within 1e-6</p>'),\n43             ('-1.234567', -1.234567,  '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is greater than -1.234567 within 1e-6</p>'),\n44             ('-1.234567', -1.234568,  '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not greater than -1.234567 within 1e-6</p>'),\n45         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 37,
+      "line_range": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "47     def test_lt(self, dex_output):\n48         assert rows_for(dex_output, 'LT-004') == [\n49             ('1.234567', 1.234564, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than 1.234567 within 1e-6</p>'),\n50             ('1.234567', 1.234565, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than 1.234567 within 1e-6</p>'),\n51             ('1.234567', 1.234566, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than 1.234567 within 1e-6</p>'),\n52             ('1.234567', 1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than 1.234567 within 1e-6</p>'),\n53             ('1.234567', 1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not less than 1.234567 within 1e-6</p>'),\n54             ('1.234567', 1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not less than 1.234567 within 1e-6</p>'),\n55             ('1.234567', 1.23457,  '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not less than 1.234567 within 1e-6</p>'),\n56         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 48,
+      "line_range": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "58     def test_gte(self, dex_output):\n59         assert rows_for(dex_output, 'GTE-004') == [\n60             ('-1.234567', -1.2347,   '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not greater than or equal to -1.234567 within 1e-6</p>'),\n61             ('-1.234567', -1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not greater than or equal to -1.234567 within 1e-6</p>'),\n62             ('-1.234567', -1.234568, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is greater than or equal to -1.234567 within 1e-6</p>'),\n63             ('-1.234567', -1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is greater than or equal to -1.234567 within 1e-6</p>'),\n64             ('-1.234567', -1.234566, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is greater than or equal to -1.234567 within 1e-6</p>'),\n65             ('-1.234567', -1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is greater than or equal to -1.234567 within 1e-6</p>'),\n66             ('-1.234567', -1.234568, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is greater than or equal to -1.234567 within 1e-6</p>'),\n67         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 59,
+      "line_range": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "69     def test_lte(self, dex_output):\n70         assert rows_for(dex_output, 'LTE-004') == [\n71             ('1.234567', 1.234564, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than or equal to 1.234567 within 1e-6</p>'),\n72             ('1.234567', 1.234565, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than or equal to 1.234567 within 1e-6</p>'),\n73             ('1.234567', 1.234566, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than or equal to 1.234567 within 1e-6</p>'),\n74             ('1.234567', 1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than or equal to 1.234567 within 1e-6</p>'),\n75             ('1.234567', 1.234568, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is less than or equal to 1.234567 within 1e-6</p>'),\n76             ('1.234567', 1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not less than or equal to 1.234567 within 1e-6</p>'),\n77             ('1.234567', 1.23457,  '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not less than or equal to 1.234567 within 1e-6</p>'),\n78         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 70,
+      "line_range": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "80     def test_eq(self, dex_output):\n81         assert rows_for(dex_output, 'EQ-004') == [\n82             ('-1.234567', -1.2347,   '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not equal to -1.234567 within 1e-6</p>'),\n83             ('-1.234567', -1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not equal to -1.234567 within 1e-6</p>'),\n84             ('-1.234567', -1.234568, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is equal to -1.234567 within 1e-6</p>'),\n85             ('-1.234567', -1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is equal to -1.234567 within 1e-6</p>'),\n86             ('-1.234567', -1.234566, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is equal to -1.234567 within 1e-6</p>'),\n87             ('-1.234567', -1.234565, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not equal to -1.234567 within 1e-6</p>'),\n88             ('-1.234567', -1.234564, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not equal to -1.234567 within 1e-6</p>'),\n89         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 81,
+      "line_range": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "91     def test_ne(self, dex_output):\n92         assert rows_for(dex_output, 'NE-004') == [\n93             ('1.234567', 1.234564, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is not equal to 1.234567 within 1e-6</p>'),\n94             ('1.234567', 1.234565, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is not equal to 1.234567 within 1e-6</p>'),\n95             ('1.234567', 1.234566, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is equal to 1.234567 within 1e-6</p>'),\n96             ('1.234567', 1.234567, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is equal to 1.234567 within 1e-6</p>'),\n97             ('1.234567', 1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is equal to 1.234567 within 1e-6</p>'),\n98             ('1.234567', 1.234569, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is not equal to 1.234567 within 1e-6</p>'),\n99             ('1.234567', 1.23457,  '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is not equal to 1.234567 within 1e-6</p>'),\n100         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 92,
+      "line_range": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "102     def test_range_neither_inclusive(self, dex_output):\n103         assert rows_for(dex_output, 'RANGE-019') == [\n104             ('(-1.234567,1.234567)', -1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (non-inclusive)</p>'),\n105             ('(-1.234567,1.234567)', -1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (non-inclusive)</p>'),\n106             ('(-1.234567,1.234567)', -1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (non-inclusive)</p>'),\n107             ('(-1.234567,1.234567)',  0.0,      '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (non-inclusive)</p>'),\n108             ('(-1.234567,1.234567)',  1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (non-inclusive)</p>'),\n109             ('(-1.234567,1.234567)',  1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (non-inclusive)</p>'),\n110             ('(-1.234567,1.234567)',  1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (non-inclusive)</p>'),\n111         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 103,
+      "line_range": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "113     def test_range_upper_only_exclusive(self, dex_output):\n114         assert rows_for(dex_output, 'RANGE-020') == [\n115             ('(-1.234567,1.234567]', -1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (upper-only inclusive)</p>'),\n116             ('(-1.234567,1.234567]', -1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (upper-only inclusive)</p>'),\n117             ('(-1.234567,1.234567]', -1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (upper-only inclusive)</p>'),\n118             ('(-1.234567,1.234567]',  0.0,      '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (upper-only inclusive)</p>'),\n119             ('(-1.234567,1.234567]',  1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (upper-only inclusive)</p>'),\n120             ('(-1.234567,1.234567]',  1.234568, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (upper-only inclusive)</p>'),\n121             ('(-1.234567,1.234567]',  1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (upper-only inclusive)</p>'),\n122         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 114,
+      "line_range": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "124     def test_range_lower_only_exclusive(self, dex_output):\n125         assert rows_for(dex_output, 'RANGE-021') == [\n126             ('[-1.234567,1.234567)', -1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (lower-only inclusive)</p>'),\n127             ('[-1.234567,1.234567)', -1.234568, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (lower-only inclusive)</p>'),\n128             ('[-1.234567,1.234567)', -1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (lower-only inclusive)</p>'),\n129             ('[-1.234567,1.234567)',  0.0,      '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (lower-only inclusive)</p>'),\n130             ('[-1.234567,1.234567)',  1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (lower-only inclusive)</p>'),\n131             ('[-1.234567,1.234567)',  1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (lower-only inclusive)</p>'),\n132             ('[-1.234567,1.234567)',  1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (lower-only inclusive)</p>'),\n133         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 125,
+      "line_range": [
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "135     def test_range_both_inclusive(self, dex_output):\n136         assert rows_for(dex_output, 'RANGE-022') == [\n137             ('[-1.234567,1.234567]', -1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (inclusive)</p>'),\n138             ('[-1.234567,1.234567]', -1.234568, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (inclusive)</p>'),\n139             ('[-1.234567,1.234567]', -1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (inclusive)</p>'),\n140             ('[-1.234567,1.234567]',  0.0,      '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (inclusive)</p>'),\n141             ('[-1.234567,1.234567]',  1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (inclusive)</p>'),\n142             ('[-1.234567,1.234567]',  1.234568, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between -1.234567 and 1.234567  within 1e-6 (inclusive)</p>'),\n143             ('[-1.234567,1.234567]',  1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between -1.234567 and 1.234567  within 1e-6 (inclusive)</p>'),\n144         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 136,
+      "line_range": [
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "146     def test_range_same_value_inclusive(self, dex_output):\n147         assert rows_for(dex_output, 'RANGE-023') == [\n148             ('[1.234567,1.234567]', 1.234563, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567  within 1e-6 (inclusve). Equivalent to eq 1.234567</p>'),\n149             ('[1.234567,1.234567]', 1.234564, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567  within 1e-6 (inclusve). Equivalent to eq 1.234567</p>'),\n150             ('[1.234567,1.234567]', 1.234565, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567  within 1e-6 (inclusve). Equivalent to eq 1.234567</p>'),\n151             ('[1.234567,1.234567]', 1.234566, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between 1.234567 and 1.234567  within 1e-6 (inclusve). Equivalent to eq 1.234567</p>'),\n152             ('[1.234567,1.234567]', 1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between 1.234567 and 1.234567  within 1e-6 (inclusve). Equivalent to eq 1.234567</p>'),\n153             ('[1.234567,1.234567]', 1.234568, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between 1.234567 and 1.234567  within 1e-6 (inclusve). Equivalent to eq 1.234567</p>'),\n154             ('[1.234567,1.234567]', 1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567  within 1e-6 (inclusve). Equivalent to eq 1.234567</p>'),\n155         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 147,
+      "line_range": [
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "157     def test_range_same_non_value_inclusive(self, dex_output):\n158         assert rows_for(dex_output, 'RANGE-024') == [\n159             ('[1.234567,1.234567]', 1.234563, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567  within 1e-6 (non-inclusve).</p>'),\n160             ('(1.234567,1.234567)', 1.234564, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567  within 1e-6 (non-inclusve).</p>'),\n161             ('(1.234567,1.234567)', 1.234565, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567  within 1e-6 (non-inclusve).</p>'),\n162             ('(1.234567,1.234567)', 1.234566, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567  within 1e-6 (non-inclusve).</p>'),\n163             ('(1.234567,1.234567)', 1.234567, '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - EU chanval is between 1.234567 and 1.234567  within 1e-6 (non-inclusve).</p>'),\n164             ('(1.234567,1.234567)', 1.234568, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567  within 1e-6 (non-inclusve).</p>'),\n165             ('(1.234567,1.234567)', 1.234569, '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - EU chanval is not between 1.234567 and 1.234567  within 1e-6 (non-inclusve).</p>'),\n166         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_eu_with_tol_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 158,
+      "line_range": [
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "36     def test_eq(self, dex_output):\n37         assert rows_for(dex_output, 'STATUS-001') == [\n38             ('OPTION_1', 'OPTION_1', '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - Status chanval is equal to OPTION_1</p>'),\n39             ('OPTION_1', 'OPTION_2', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - Status chanval is not equal to OPTION_1</p>'),\n40         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_stats_and_dn_str_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 37,
+      "line_range": [
+        37,
+        38,
+        39
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "42     def test_ne(self, dex_output):\n43         assert rows_for(dex_output, 'STATUS-002') == [\n44             ('OPTION_1', 'OPTION_1', '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - Status chanval is not equal to OPTION_2</p>'),\n45             ('OPTION_1', 'OPTION_2', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - Status chanval is equal to OPTION_2</p>'),\n46         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_stats_and_dn_str_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 43,
+      "line_range": [
+        43,
+        44,
+        45
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "48     def test_isin(self, dex_output):\n49         assert rows_for(dex_output, 'STATUS-003') == [\n50             ('OPTION_1, OPTION_2', 'OPTION_1', '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - Status chanval is either OPTION_1 or OPTION_2</p>'),\n51             ('OPTION_1, OPTION_2', 'OPTION_2', '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - Status chanval is either OPTION_1 or OPTION_2</p>'),\n52         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_stats_and_dn_str_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 49,
+      "line_range": [
+        49,
+        50,
+        51
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "54     def test_notin(self, dex_output):\n55         assert rows_for(dex_output, 'STATUS-004') == [\n56             ('OPTION_1, OPTION_2', 'OPTION_1', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - Status chanval is not neither OPTION_1 nor OPTION_2</p>'),\n57             ('OPTION_1, OPTION_2', 'OPTION_2', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - Status chanval is not neither OPTION_1 nor OPTION_2</p>'),\n58         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_stats_and_dn_str_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 55,
+      "line_range": [
+        55,
+        56,
+        57
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "64     def test_eq(self, dex_output):\n65         assert rows_for(dex_output, 'DNSTR-001') == [\n66             ('StringValue1', 'StringValue1', '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN String chanval is equal to StringValue1</p>'),\n67             ('StringValue1', 'StringValue2', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN String chanval is not equal to StringValue1</p>'),\n68         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_stats_and_dn_str_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 65,
+      "line_range": [
+        65,
+        66,
+        67
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "70     def test_ne(self, dex_output):\n71         assert rows_for(dex_output, 'DNSTR-002') == [\n72             ('StringValue1', 'StringValue1', '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN String chanval is not equal to StringValue1</p>'),\n73             ('StringValue1', 'StringValue2', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN String chanval is equal to StringValue1</p>'),\n74         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_stats_and_dn_str_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 71,
+      "line_range": [
+        71,
+        72,
+        73
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "76     def test_isin(self, dex_output):\n77         assert rows_for(dex_output, 'DNSTR-003') == [\n78             ('StringValue1,StringValue2', 'StringValue1', '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN String chanval is equal to StringValue1</p>'),\n79             ('StringValue1,StringValue2', 'StringValue2', '<p><strong><span style=\"color:#68BC00\">Expected</span></strong> - DN String chanval is equal to StringValue1</p>'),\n80         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_stats_and_dn_str_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 77,
+      "line_range": [
+        77,
+        78,
+        79
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "82     def test_notin(self, dex_output):\n83         assert rows_for(dex_output, 'DNSTR-004') == [\n84             ('StringValue1,StringValue2', 'StringValue1', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN String chanval is equal to StringValue1</p>'),\n85             ('StringValue1,StringValue2', 'StringValue2', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - DN String chanval is equal to StringValue1</p>'),\n86         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_eha_bulk_dispo_stats_and_dn_str_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 83,
+      "line_range": [
+        83,
+        84,
+        85
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "41     def test_evr_exact_name_match(self, dex, evr_container):\n42         assert [(e['name'], e['message'], e['disposition']) for e in evr_container.isin('name', ['MATCH_BY_EXACT_EVR_NAME', 'DONT_MATCH_BY_EXACT_EVR_NAME'])] == [\n43             ('MATCH_BY_EXACT_EVR_NAME', \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name has the exact name MATCH_BY_EXACT_EVR_NAME</p>'),\n44             ('DONT_MATCH_BY_EXACT_EVR_NAME', \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>')\n45             ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_evr_bulk_dispo.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 42,
+      "line_range": [
+        42,
+        43,
+        44
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "47     def test_evr_regex_name_match(self, dex, evr_container):\n48         assert [(e['name'], e['message'], e['disposition']) for e in evr_container.isin('name', ['MATCH_BY_EVR_NAME_REGEX_A', 'MATCH_BY_EVR_NAME_REGEX_B', 'MATCH_BY_EVR_NAME_REGEX_C', 'DONT_MATCH_BY_EVR_NAME_REGEX'])] == [\n49             ('MATCH_BY_EVR_NAME_REGEX_A', \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]</p>'),\n50             ('MATCH_BY_EVR_NAME_REGEX_B', \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]</p>'),\n51             ('MATCH_BY_EVR_NAME_REGEX_C', \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n52             ('DONT_MATCH_BY_EVR_NAME_REGEX', \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>')\n53             ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_evr_bulk_dispo.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 48,
+      "line_range": [
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "55     def test_evr_regex_message_match(self, dex, evr_container):\n56         assert [(e['name'], e['message'], e['disposition']) for e in evr_container.isin('name', ['MATCH_BY_EVR_NAME_WITH_MESSAGE_REGEX'])] == [\n57             ('MATCH_BY_EVR_NAME_WITH_MESSAGE_REGEX', 'Please _-_-_-_ match 0909090 this qwqwqwq message.', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s message matches the regex Please.*match.*this.*message\\\\.</p>'),\n58             ('MATCH_BY_EVR_NAME_WITH_MESSAGE_REGEX', \"But don't match this one.\", '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>')            \n59             ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_evr_bulk_dispo.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 56,
+      "line_range": [
+        56,
+        57,
+        58
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "64         #SO  here, we expect the first two to trigger the disposition and all the rest to fail.\n65         assert [(e['name'], e['message'], e['disposition']) for e in evr_container.isin('name', ['NAME_AND_REGEX_MATCH_A', 'NAME_AND_REGEX_MATCH_B', 'NAME_AND_REGEX_MATCH_C'])] == [\n66             ('NAME_AND_REGEX_MATCH_A', 'Please _-_-_-_ match 0909090 this qwqwqwq message.', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.</p>'),\n67             ('NAME_AND_REGEX_MATCH_B', 'Please _-_-_-_ match 0909090 this qwqwqwq message.', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.</p>'),\n68             ('NAME_AND_REGEX_MATCH_C', 'Please _-_-_-_ match 0909090 this qwqwqwq message.', '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n69             ('NAME_AND_REGEX_MATCH_A', \"But don't match this one.\", '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n70             ('NAME_AND_REGEX_MATCH_B', \"But don't match this one.\", '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n71             ('NAME_AND_REGEX_MATCH_C', \"But don't match this one.\", '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n72             ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_evr_bulk_dispo.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 65,
+      "line_range": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "36     def test_evr_exact_name_match(self, dex_output):\n37         assert evr_rows_for(dex_output, ['MATCH_BY_EXACT_EVR_NAME', 'DONT_MATCH_BY_EXACT_EVR_NAME']) == [\n38             ('MATCH_BY_EXACT_EVR_NAME',      \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name has the exact name MATCH_BY_EXACT_EVR_NAME</p>'),\n39             ('DONT_MATCH_BY_EXACT_EVR_NAME', \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n40         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_evr_bulk_dispo_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 37,
+      "line_range": [
+        37,
+        38,
+        39
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "42     def test_evr_regex_name_match(self, dex_output):\n43         assert evr_rows_for(dex_output, ['MATCH_BY_EVR_NAME_REGEX_A', 'MATCH_BY_EVR_NAME_REGEX_B', 'MATCH_BY_EVR_NAME_REGEX_C', 'DONT_MATCH_BY_EVR_NAME_REGEX']) == [\n44             ('MATCH_BY_EVR_NAME_REGEX_A',   \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]</p>'),\n45             ('MATCH_BY_EVR_NAME_REGEX_B',   \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]</p>'),\n46             ('MATCH_BY_EVR_NAME_REGEX_C',   \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n47             ('DONT_MATCH_BY_EVR_NAME_REGEX', \"It doesn't matter what this message is\", '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n48         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_evr_bulk_dispo_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 43,
+      "line_range": [
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "50     def test_evr_regex_message_match(self, dex_output):\n51         assert evr_rows_for(dex_output, ['MATCH_BY_EVR_NAME_WITH_MESSAGE_REGEX']) == [\n52             ('MATCH_BY_EVR_NAME_WITH_MESSAGE_REGEX', 'Please _-_-_-_ match 0909090 this qwqwqwq message.', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s message matches the regex Please.*match.*this.*message\\\\.</p>'),\n53             ('MATCH_BY_EVR_NAME_WITH_MESSAGE_REGEX', \"But don't match this one.\",                         '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n54         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_evr_bulk_dispo_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 51,
+      "line_range": [
+        51,
+        52,
+        53
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "56     def test_evr_regex_message_and_regex_name_match(self, dex_output):\n57         assert evr_rows_for(dex_output, ['NAME_AND_REGEX_MATCH_A', 'NAME_AND_REGEX_MATCH_B', 'NAME_AND_REGEX_MATCH_C']) == [\n58             ('NAME_AND_REGEX_MATCH_A', 'Please _-_-_-_ match 0909090 this qwqwqwq message.', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.</p>'),\n59             ('NAME_AND_REGEX_MATCH_B', 'Please _-_-_-_ match 0909090 this qwqwqwq message.', '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.</p>'),\n60             ('NAME_AND_REGEX_MATCH_C', 'Please _-_-_-_ match 0909090 this qwqwqwq message.', '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n61             ('NAME_AND_REGEX_MATCH_A', \"But don't match this one.\",                          '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n62             ('NAME_AND_REGEX_MATCH_B', \"But don't match this one.\",                          '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n63             ('NAME_AND_REGEX_MATCH_C', \"But don't match this one.\",                          '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>'),\n64         ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_evr_bulk_dispo_df.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 57,
+      "line_range": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "53         # Disposition column should now exist and have a non-empty value\n54         assert \"disposition\" in df.columns\n55         assert df.loc[df.index[0], \"disposition\"]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_frame_dispositions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 54,
+      "line_range": [
+        54
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "54         assert \"disposition\" in df.columns\n55         assert df.loc[df.index[0], \"disposition\"]\n56 \n57         # Frame-level store should know about this row\n58         dispos = df.get_row_dispositions(df.index[0])\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_frame_dispositions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 55,
+      "line_range": [
+        55,
+        56,
+        57
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "58         dispos = df.get_row_dispositions(df.index[0])\n59         assert len(dispos) == 1\n60 \n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_frame_dispositions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 59,
+      "line_range": [
+        59
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "72         # First index should no longer be present\n73         assert idx0 not in df2.index\n74         # And its dispositions should be pruned\n75         all_dispos = df2.get_row_dispositions()\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_frame_dispositions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 73,
+      "line_range": [
+        73,
+        74
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "75         all_dispos = df2.get_row_dispositions()\n76         assert idx0 not in all_dispos\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_frame_dispositions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 76,
+      "line_range": [
+        76
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "42         dex.stamp_all()\n43         assert [e['disposition'][0].parts for e in evr_container] == [\n44             [{'bold': True, 'font_color': '#FF6347'}, 'Unexpected', ' - ', \"This EVR's name has the exact name MATCH_BY_EXACT_EVR_NAME\"],\n45             [{'bold': True, 'font_color': '#AD44AD'}, 'No Autodisposition', ' - ', 'Manual Disposition Needed'],\n46             [{'bold': True, 'font_color': '#FF6347'}, 'Unexpected', ' - ', \"This EVR's name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]\"],\n47             [{'bold': True, 'font_color': '#FF6347'}, 'Unexpected', ' - ', \"This EVR's name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]\"],\n48             [{'bold': True, 'font_color': '#AD44AD'}, 'No Autodisposition', ' - ', 'Manual Disposition Needed'],\n49             [{'bold': True, 'font_color': '#AD44AD'}, 'No Autodisposition', ' - ', 'Manual Disposition Needed'],\n50             [{'bold': True, 'font_color': '#FF6347'}, r'Unexpected', ' - ', \"This EVR's message matches the regex Please.*match.*this.*message\\\\.\"],\n51             [{'bold': True, 'font_color': '#AD44AD'}, 'No Autodisposition', ' - ', 'Manual Disposition Needed'],\n52             [{'bold': True, 'font_color': '#FF6347'}, 'Unexpected', ' - ', \"This EVR's name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.\"],\n53             [{'bold': True, 'font_color': '#FF6347'}, 'Unexpected', ' - ', \"This EVR's name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.\"],\n54             [{'bold': True, 'font_color': '#AD44AD'}, 'No Autodisposition', ' - ', 'Manual Disposition Needed'],\n55             [{'bold': True, 'font_color': '#AD44AD'}, 'No Autodisposition', ' - ', 'Manual Disposition Needed'],\n56             [{'bold': True, 'font_color': '#AD44AD'}, 'No Autodisposition', ' - ', 'Manual Disposition Needed'],\n57             [{'bold': True, 'font_color': '#AD44AD'}, 'No Autodisposition', ' - ', 'Manual Disposition Needed'],\n58             ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_stamp_and_format.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 43,
+      "line_range": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "63         dex.stamp_all()\n64         assert [e['disposition'] for e in evr_container] == [\n65             '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name has the exact name MATCH_BY_EXACT_EVR_NAME</p><br><p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name has the exact name MATCH_BY_EXACT_EVR_NAME</p>',\n66             '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>',\n67             '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]</p><br><p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]</p>',\n68             '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]</p><br><p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]</p>',\n69             '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>',\n70             '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>',\n71             '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s message matches the regex Please.*match.*this.*message\\\\.</p><br><p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s message matches the regex Please.*match.*this.*message\\\\.</p>',\n72             '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>',\n73             '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.</p><br><p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.</p>',\n74             '<p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.</p><br><p><strong><span style=\"color:#FF6347\">Unexpected</span></strong> - This EVR\\'s name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.</p>',\n75             '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>',\n76             '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>',\n77             '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>',\n78             '<p><strong><span style=\"color:#AD44AD\">No Autodisposition</span></strong> - Manual Disposition Needed</p>',\n79             ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_stamp_and_format.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 64,
+      "line_range": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "84         dex.stamp_all()\n85         assert [e['disposition'] for e in evr_container] == [\n86             \"Unexpected - This EVR's name has the exact name MATCH_BY_EXACT_EVR_NAME\\nUnexpected - This EVR's name has the exact name MATCH_BY_EXACT_EVR_NAME\\nUnexpected - This EVR's name has the exact name MATCH_BY_EXACT_EVR_NAME\",\n87             'No Autodisposition - Manual Disposition Needed',\n88             \"Unexpected - This EVR's name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]\\nUnexpected - This EVR's name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]\\nUnexpected - This EVR's name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]\",\n89             \"Unexpected - This EVR's name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]\\nUnexpected - This EVR's name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]\\nUnexpected - This EVR's name matches the regex MATCH_BY_EVR_NAME_REGEX_[A|B]\",\n90             'No Autodisposition - Manual Disposition Needed',\n91             'No Autodisposition - Manual Disposition Needed',\n92             \"Unexpected - This EVR's message matches the regex Please.*match.*this.*message\\\\.\\nUnexpected - This EVR's message matches the regex Please.*match.*this.*message\\\\.\\nUnexpected - This EVR's message matches the regex Please.*match.*this.*message\\\\.\",\n93             'No Autodisposition - Manual Disposition Needed',\n94             \"Unexpected - This EVR's name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.\\nUnexpected - This EVR's name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.\\nUnexpected - This EVR's name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.\",\n95             \"Unexpected - This EVR's name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.\\nUnexpected - This EVR's name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.\\nUnexpected - This EVR's name matches NAME_AND_REGEX_MATCH_[A|B] and its message matches the regex Please.*match.*this.*message\\\\.\",\n96             'No Autodisposition - Manual Disposition Needed',\n97             'No Autodisposition - Manual Disposition Needed',\n98             'No Autodisposition - Manual Disposition Needed',\n99             'No Autodisposition - Manual Disposition Needed',\n100             ]\n",
+      "col_offset": 8,
+      "filename": "src/tts_dexter/test/test_stamp_and_format.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 85,
+      "line_range": [
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.7.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    }
+  ]
+}
